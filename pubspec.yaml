@@ -1,0 +1,42 @@
+name: fashon_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.1.0
+  gap: ^3.0.1
+  ionicons: ^0.2.2
+  flutter_credit_card: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/svgImages/
+    - assets/logo/
+
+  fonts:
+    - family: "TenorSans"
+      fonts:
+        - asset: assets/fonts/TenorSans-Regular.ttf
+
